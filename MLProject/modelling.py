@@ -44,7 +44,6 @@ X_train, X_test, y_train, y_test = train_test_split(
 print(f"Train   : {X_train.shape}, Test: {X_test.shape}")
 
 # ─── 3. MLflow Experiment ──────────────────────────────────────────────────────
-mlflow.set_experiment("Indonesian_Food_Recipes")
 
 params = {
     "n_estimators": 100,
