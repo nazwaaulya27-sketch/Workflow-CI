@@ -1,0 +1,7 @@
+name: Indonesian_Food_Recipes
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    command: "python modelling.py"
